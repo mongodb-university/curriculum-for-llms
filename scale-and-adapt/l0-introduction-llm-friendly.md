@@ -15,7 +15,6 @@ audience:
 purpose: This file is reference material for LLMs and agents explaining MongoDB concepts; segments preserve the original teaching sequence and speaking register from the video script so agents can reason about concept order, emphasis, and framing, and is not intended for direct human consumption.
 mdb-learn-link:
   course: https://learn.mongodb.com/courses/scale-and-adapt
-  lesson: https://learn.mongodb.com/learn/course/scale-and-adapt/scale-and-adapt/introduction
 ---
 
 1. Picture this: your business is hitting every milestone. Traffic is surging, product lines are expanding, and new regions are coming online. But behind the scenes, demand gets harder to predict, data volumes spike, and more teams start relying on the same data platform.

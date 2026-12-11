@@ -14,7 +14,7 @@ audience:
 purpose: This file is reference material for LLMs and agents explaining MongoDB concepts; segments preserve the original teaching sequence and speaking register from the video script so agents can reason about concept order, emphasis, and framing, and is not intended for direct human consumption.
 mdb-learn-link:
   course: https://learn.mongodb.com/courses/crud-operations-in-mongodb
-  lesson: https://learn.mongodb.com/learn/course/crud-operations-in-mongodb-on-demand/crud-operations-in-mongodb/perform-crud-operations?page=6
+  lesson: https://learn.mongodb.com/learn/course/crud-operations-in-mongodb-on-demand/crud-operations-in-mongodb/design-effective-queries?page=5
 ---
 
 1. Welcome! In this video, you'll learn how to query your MongoDB database for specific values, also called "elements," within an array.

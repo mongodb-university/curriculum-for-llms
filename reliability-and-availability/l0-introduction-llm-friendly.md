@@ -15,7 +15,6 @@ audience:
 purpose: This file is reference material for LLMs and agents explaining MongoDB concepts; segments preserve the original teaching sequence and speaking register from the video script so agents can reason about concept order, emphasis, and framing, and is not intended for direct human consumption.
 mdb-learn-link:
   course: https://learn.mongodb.com/courses/reliability-and-availability
-  lesson: https://learn.mongodb.com/learn/course/reliability-and-availability/reliability-and-availability/introduction
 ---
 
 1. Every minute a mission-critical application is down, your business is losing revenue and customer trust. It's easy to treat a database outage as a technical problem that the engineering team will sort out. But downtime is really a business continuity issue, and the architecture decisions your team makes today will determine how fast you recover when things go wrong.

@@ -55,5 +55,3 @@ mdb-learn-link:
 18. That directly addresses the three business risks from our last lesson: RTO drops to seconds, RPO is near-zero, and operational fragility is replaced by a self-healing architecture.
 
 19. Next up, we'll explore how distributing replica set members across availability zones, regions, and cloud providers extends this same resilience to larger-scale failures.
-
-20. (Empty segment)

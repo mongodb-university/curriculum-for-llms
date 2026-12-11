@@ -17,7 +17,7 @@ mdb-learn-link:
   course: https://learn.mongodb.com/courses/advanced-schema-patterns-and-antipatterns
 ---
 
-1. Welcome! My name is `instructor_name`, and I'm a `instructor_role` at MongoDB. Manuel and I are excited to be your guides through this skill badge on "Advanced Schema Design Patterns and Antipatterns." Here, you will learn essential skills to harness the full power of MongoDB to design applications that are not just functional but also highly efficient and performant.
+1. Welcome! My name is `instructor_name`, and I'm a `instructor_role` at MongoDB. `instructor_2_name` and I are excited to be your guides through this skill badge on "Advanced Schema Design Patterns and Antipatterns." Here, you will learn essential skills to harness the full power of MongoDB to design applications that are not just functional but also highly efficient and performant.
 
 2. By mastering advanced schema patterns and understanding common antipatterns, you'll be equipped to build your apps on top of a database optimized for speed, scalability, and flexibility.
 

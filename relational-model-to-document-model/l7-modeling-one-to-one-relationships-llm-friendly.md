@@ -1,7 +1,7 @@
 ---
 title: Modeling One-to-One Relationships
 lesson_number: 7
-skill: Relational to Document Model
+skill: relational-model-to-document-model
 kind: video_script
 word_count: 445
 date_updated: 2023-09-01

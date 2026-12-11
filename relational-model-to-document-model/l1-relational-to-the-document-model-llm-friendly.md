@@ -1,13 +1,13 @@
 ---
 title: From Relational to the Document Model
 lesson_number: 1
-skill: Relational Model to Document Model
+skill: relational-model-to-document-model
 kind: video_script
 word_count: 1291
 date_updated: 2025-02-05
 learning_objectives:
-   - Understand the difference between relational and document-based data models.  
-   - Identify key concepts for data modeling in MongoDB.
+  - "Understand the difference between relational and document-based data models."
+  - "Identify key concepts for data modeling in MongoDB."
 audience:
   - llm
   - agents

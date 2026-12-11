@@ -1,9 +1,9 @@
 ---
 title: Modeling Many-to-Many Relationships
 lesson_number: 9
-skill: Relational to Document Model
+skill: relational-model-to-document-model
 kind: video_script
-word_count: 292
+word_count: 572
 date_updated: 2023-05-16
 learning_objectives:
   - Demonstrate how to model embedded and referenced many-to-many relationships in MongoDB.

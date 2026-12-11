@@ -3,7 +3,7 @@ title: Updating MongoDB Documents by Using updateOne()
 lesson_number: 3
 skill: crud-operations
 kind: video_script
-word_count: 648
+word_count: 935
 date_updated: 2022-05-20
 learning_objectives:
   - Define common update operators and their respective benefits ($push, $set)

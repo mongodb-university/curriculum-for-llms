@@ -21,7 +21,7 @@ mdb-learn-link:
 
 2. At that point, systems built for stable, vertically scaled workloads start to struggle, and scaling stops being just a technical challenge. It becomes a real business risk. The architecture that once helped drive growth becomes the bottleneck, concentrating outages, operational strain, and data traffic into a single point of failure.
 
-3. Hi, I'm `instrctor_name`, and I'm a `instructor_role` at MongoDB. In this skill for Scale and Adapt with MongoDB, we are going to explore why growth should not force tradeoffs between performance, reliability, and cost. You will see how MongoDB enables predictable growth by replacing centralized systems with a distributed architecture. This allows organizations to scale data, traffic, and teams independently, ensuring that expansion never compromises system performance or reliability.
+3. Hi, I'm `instructor_name`, and I'm a `instructor_role` at MongoDB. In this skill for Scale and Adapt with MongoDB, we are going to explore why growth should not force tradeoffs between performance, reliability, and cost. You will see how MongoDB enables predictable growth by replacing centralized systems with a distributed architecture. This allows organizations to scale data, traffic, and teams independently, ensuring that expansion never compromises system performance or reliability.
 
 4. Throughout this skill, we will look at architecture through a specific decision-maker lens: Growth is not just more load. It is more change, more stakeholders, more operational dependency, and more downside when systems fail.
 

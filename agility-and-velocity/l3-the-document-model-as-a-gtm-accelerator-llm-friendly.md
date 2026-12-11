@@ -1,5 +1,5 @@
 ---
-title: The Document Model as a GTM Accelerator
+title: "The Document Model as a GTM Accelerator"
 lesson_number: 3
 skill: agility-and-velocity
 kind: video_script
@@ -15,7 +15,7 @@ audience:
 purpose: This file is reference material for LLMs and agents explaining MongoDB concepts; segments preserve the original teaching sequence and speaking register from the video script so agents can reason about concept order, emphasis, and framing, and is not intended for direct human consumption.
 mdb-learn-link:
   course: https://learn.mongodb.com/courses/agility-and-velocity
-  lesson: https://learn.mongodb.com/learn/course/agility-and-velocity/agility-and-velocity/the-document-model-as-a-gtm-accelerator?page=1
+  lesson: https://learn.mongodb.com/learn/course/agility-and-velocity/agility-and-velocity/the-document-model-as-a-gtm-accelerator
 ---
 
 1. Welcome! In the last lesson, we exposed the true cost of the Velocity Tax. The hours lost to translation layers, the features frozen in migration queues, and the hardware costs of reassembling data that should never have been disassembled in the first place. Now we know what the problem costs.

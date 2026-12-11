@@ -15,14 +15,13 @@ audience:
 purpose: This file is reference material for LLMs and agents explaining MongoDB concepts; segments preserve the original teaching sequence and speaking register from the video script so agents can reason about concept order, emphasis, and framing, and is not intended for direct human consumption.
 mdb-learn-link:
   course: https://learn.mongodb.com/courses/cluster-reliability
-  lesson: https://learn.mongodb.com/courses/cluster-reliability
 ---
 
 1. Picture this: You have a popular, high traffic application backed by a MongoDB cluster. Everything seems to be in place and running smoothly, and yet; something's wrong. Suddenly, read latency starts climbing. Your users start to complain, and the clock is ticking to get this fixed. Can you quickly identify the cause? Can you resolve this without downtime? Perhaps most importantly: what can you do to prevent it from happening again in the future?
 
 2. Welcome to MongoDB's Cluster Remediation skill. This skill will empower system administrators, like you, with the skills and tools you need to identify, mitigate, and remediate issues you may encounter with your MongoDB clusters. This ensures that your data remains secure, highly available, and resilient.
 
-3. My name is <NAME>. I'm a <TITLE> at MongoDB. In this skill, you'll benefit from MongoDB's expertise in helping customers implement best practices, and to optimize their clusters. I'll be your guide as we explore strategies to keep your MongoDB systems resilient and performant.
+3. My name is `instructor_name`. I'm a `instructor_role` at MongoDB. In this skill, you'll benefit from MongoDB's expertise in helping customers implement best practices, and to optimize their clusters. I'll be your guide as we explore strategies to keep your MongoDB systems resilient and performant.
 
 4. First, we'll discuss how to assess the overall health of your clusters, so you can understand baseline performance.
 

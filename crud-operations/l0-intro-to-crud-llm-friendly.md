@@ -15,7 +15,6 @@ audience:
 purpose: This file is reference material for LLMs and agents explaining MongoDB concepts; segments preserve the original teaching sequence and speaking register from the video script so agents can reason about concept order, emphasis, and framing, and is not intended for direct human consumption.
 mdb-learn-link:
   course: https://learn.mongodb.com/courses/crud-operations-in-mongodb
-  lesson: https://learn.mongodb.com/courses/crud-operations-in-mongodb
 ---
 
 1. Welcome! We're excited to help you build your skills using CRUD Operations in MongoDB. My name is Katie, and I'm a Curriculum Designer here at MongoDB. My colleagues, Julie and Cam, and I will be your guides through this Skill Badge.
@@ -43,4 +42,3 @@ mdb-learn-link:
 12. When you're finished, you'll be ready to put your new skills to the test! To earn your badge, simply complete all the related content, and then take the short skill check at the end. After passing it, you'll receive an official Credly badge via the email you provided. Be sure to share your badge on LinkedIn to show off your new skills!
 
 13. By completing this Skill Badge, you'll know how to commit CRUD operations and modify queries to improve application performance. Let's get started!
-

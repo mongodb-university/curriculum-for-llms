@@ -15,10 +15,10 @@ audience:
 purpose: This file is reference material for LLMs and agents explaining MongoDB concepts; segments preserve the original teaching sequence and speaking register from the video script so agents can reason about concept order, emphasis, and framing, and is not intended for direct human consumption.
 mdb-learn-link:
   course: https://learn.mongodb.com/courses/scale-and-adapt
-  lesson: https://learn.mongodb.com/learn/course/scale-and-adapt/scale-and-adapt/connecting-architecture-to-operational-risk-reduction?page=1
+  lesson: https://learn.mongodb.com/learn/course/scale-and-adapt/scale-and-adapt/connecting-architecture-to-operational-risk-reduction
 ---
 
-1. What happens to Retail Screen Dynamics, or RSD, when an unexpected Black Friday spike hits, or an accidental, unoptimized query gets deployed? In their old relational system, it meant a complete business outage. But not anymore now that they migrated to MongoDB.
+1. What happens to RetailScreen Dynamics, or RSD, when an unexpected Black Friday spike hits, or an accidental, unoptimized query gets deployed? In their old relational system, it meant a complete business outage. But not anymore now that they migrated to MongoDB.
 
 2. In this lesson, we'll see how MongoDB's distributed architecture reduces blast radius, how automatic failover preserves continuity, and how modern database capabilities shift the organization from reactive exposure to proactive protection. Let's get started!
 
@@ -60,4 +60,4 @@ mdb-learn-link:
 
 21. Over time, that changes the operating model for the engineering organization as well. Scaling becomes more predictable and more automated. Teams spend less time recovering the database and more time building new ad features. The organization shifts from reactive firefighting to proactive management.
 
-22. Great job! In this lesson, we saw how MongoDB's distributed architecture protects Retail Screen Dynamics against single points of failure by shrinking the blast radius of unexpected events. We examined how replica sets deliver built-in redundancy and automatic failover to preserve RSD's business continuity across global regions. We also highlighted how modern capabilities, like `tcmalloc` and operation rejection filters, shift their strategy from passive exposure to active protection by containing harmful workloads. Finally, we saw how this architectural shift directly reduces operational risk. By moving away from a brittle, concentrated system and leveraging automated recovery, Retail Screen Dynamics can confidently trust its own growth, knowing the platform is designed to bend instead of break.
+22. Great job! In this lesson, we saw how MongoDB's distributed architecture protects RetailScreen Dynamics against single points of failure by shrinking the blast radius of unexpected events. We examined how replica sets deliver built-in redundancy and automatic failover to preserve RSD's business continuity across global regions. We also highlighted how modern capabilities, like TCMalloc and operation rejection filters, shift their strategy from passive exposure to active protection by containing harmful workloads. Finally, we saw how this architectural shift directly reduces operational risk. By moving away from a brittle, concentrated system and leveraging automated recovery, RetailScreen Dynamics can confidently trust its own growth, knowing the platform is designed to bend instead of break.

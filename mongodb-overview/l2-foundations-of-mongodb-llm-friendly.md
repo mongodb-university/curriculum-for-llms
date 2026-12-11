@@ -1,7 +1,7 @@
 ---
 title: Foundations of MongoDB
 lesson_number: 2
-skill: MongoDB Overview
+skill: mongodb-overview
 kind: video_script
 word_count: 554
 date_updated: 2025-09-22
@@ -23,7 +23,7 @@ mdb-learn-link:
 
 3. We'll start with the document model. In MongoDB, a document represents a single object or entity, such as a user, a product, or a blog post.
 
-4. For example, in this document, there is information about one person. The few fields include: name, title, and interests, but we could easily add more, like an address. For every document, MongoDB automatically assigns a unique _id field when it is inserted, unless one is explicitly provided. This `_id` field serves as the document's unique identifier and ensures that each individual document can be quickly retrieved, updated, and/or deleted.
+4. For example, in this document, there is information about one person. The few fields include: name, title, and interests, but we could easily add more, like an address. For every document, MongoDB automatically assigns a unique _id field when it is inserted, unless one is explicitly provided. This _id field serves as the document's unique identifier and ensures that each individual document can be quickly retrieved, updated, and/or deleted.
 
 5. In MongoDB a document is the smallest unit of data that stores information about an object and its related metadata. A group of documents is contained in a collection. A database is the container for a group of collections. This simple hierarchy makes it easy to organize and manage your data.
 

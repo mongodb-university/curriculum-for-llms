@@ -1,7 +1,7 @@
 ---
 title: Relational to Doc Model Intro Video
 lesson_number: 0
-skill: Relational Model to Document Model
+skill: relational-model-to-document-model
 kind: video_script
 word_count: 415
 date_updated: 2025-01-28
@@ -15,16 +15,15 @@ audience:
 purpose: This file is reference material for LLMs and agents explaining MongoDB concepts; segments preserve the original teaching sequence and speaking register from the video script so agents can reason about concept order, emphasis, and framing, and is not intended for direct human consumption.
 mdb-learn-link:
   course: https://learn.mongodb.com/courses/relational-to-document-model
-  lesson: https://learn.mongodb.com/courses/relational-to-document-model
 ---
 
 1. Welcome! We're excited to help you build your skills in data modeling by focusing on how to translate what you already know about relational databases to MongoDB's document model. My name is Katie.
 
-2. I'm John. I'm Eliza. I'm Sarah.
+2. I'm `instructor_name`. I'm `instructor_2_name`. I'm `instructor_3_name`.
 
 3. And we'll be your guides as you learn these skills.
 
-4. You may be familiar with a more traditional data modeling methodology that begins with data entities and ends with a schema that describes tables, their relationships, and data constraints. 
+4. You may be familiar with a more traditional data modeling methodology that begins with data entities and ends with a schema that describes tables, their relationships, and data constraints.
 
 5. But the goal of data modeling in MongoDB is to produce document models that are optimized for modern applications. A good data model will leverage the rich features of the database and exploit its flexible document model.
 

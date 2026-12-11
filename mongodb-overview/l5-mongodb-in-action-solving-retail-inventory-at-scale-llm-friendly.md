@@ -1,7 +1,7 @@
 ---
 title: "MongoDB in Action: Solving Retail Inventory at Scale"
 lesson_number: 5
-skill: MongoDB Overview
+skill: mongodb-overview
 kind: video_script
 word_count: 1173
 date_updated: 2025-07-18

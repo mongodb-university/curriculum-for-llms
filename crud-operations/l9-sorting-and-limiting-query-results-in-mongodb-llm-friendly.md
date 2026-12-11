@@ -3,7 +3,7 @@ title: Sorting and Limiting Query Results in MongoDB
 lesson_number: 9
 skill: crud-operations
 kind: video_script
-word_count: 594
+word_count: 1001
 date_updated: 2022-05-17
 learning_objectives:
   - Use .sort() to arrange query results in descending and ascending order
@@ -14,7 +14,7 @@ audience:
 purpose: This file is reference material for LLMs and agents explaining MongoDB concepts; segments preserve the original teaching sequence and speaking register from the video script so agents can reason about concept order, emphasis, and framing, and is not intended for direct human consumption.
 mdb-learn-link:
   course: https://learn.mongodb.com/courses/crud-operations-in-mongodb
-  lesson: https://learn.mongodb.com/learn/course/crud-operations-in-mongodb-on-demand/crud-operations-in-mongodb/perform-crud-operations?page=8
+  lesson: https://learn.mongodb.com/learn/course/crud-operations-in-mongodb-on-demand/crud-operations-in-mongodb/modify-query-results?page=1
 ---
 
 1. Welcome! In this video, we'll learn to return query results in a specified order and to constrain the number of results returned.

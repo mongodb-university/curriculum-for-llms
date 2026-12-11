@@ -1,7 +1,7 @@
 ---
 title: "Case-Sensitivity"
 lesson_number: 8
-skill: advanced-schema-design-patterns-and-antipatterns
+skill: advanced-schema-design-patterns-and-anti-patterns
 kind: video_script
 word_count: 1062
 date_updated: 2023-01-26

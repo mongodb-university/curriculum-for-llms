@@ -18,7 +18,7 @@ mdb-learn-link:
   lesson: https://learn.mongodb.com/learn/course/reliability-and-availability/reliability-and-availability/replication-and-automatic-failover
 ---
 
-1. Previously, we saw what happened when Retail Screen Dynamics' single relational database server crashed on Black Friday. The recovery took two hours, cost $2.3 million in lost ad revenue, and left three enterprise partners shopping for alternatives. The root cause was an architecture that relied on manual recovery.
+1. Previously, we saw what happened when RetailScreen Dynamics' single relational database server crashed on Black Friday. The recovery took two hours, cost $2.3 million in lost ad revenue, and left three enterprise partners shopping for alternatives. The root cause was an architecture that relied on manual recovery.
 
 2. In this video, we'll look at how MongoDB is designed to address exactly that problem. We'll walk through how replication keeps multiple copies of your data available at all times, how automatic failover promotes a new primary in seconds, how rolling upgrades let you update without downtime, and what that means for the business risks we identified in the last lesson. Let's get started!
 
@@ -34,7 +34,7 @@ mdb-learn-link:
 
 8. But what happens when the primary fails? With MongoDB, the answer is automatic failover. When a Primary node becomes unreachable, the remaining members of the replica set detect the failure through regular heartbeat checks and immediately hold an election to promote one of the Secondaries to the new Primary. No human intervention required. When the former Primary node comes back online, it rejoins the replica set as a Secondary node and catches up to the current state of the data. A standard deployment uses three members, like this example, but additional nodes can be added. The total count should be an odd number so the replica set can reach a majority and elect a Primary.
 
-9. In the case of unexpected server failure, it typically takes a replica set seconds to elect a new primary with the default configuration settings. Compare that to the two-hour manual recovery Retail Screen experienced, and the difference in business impact becomes clear.
+9. In the case of unexpected server failure, it typically takes a replica set seconds to elect a new primary with the default configuration settings. Compare that to the two-hour manual recovery RetailScreen experienced, and the difference in business impact becomes clear.
 
 10. Previously, we identified three business risks associated with manual recovery models. It's worth revisiting each one with MongoDB's architecture in mind. RTO, or Recovery Time Objective, drops from hours to seconds. There's no DBA to page, no backup to restore, and no passive standby to test and hope works. The election happens automatically, and the system is back to read/write availability in seconds. Once the failed node is repaired and rejoined, the replica set is fully restored.
 
@@ -55,4 +55,3 @@ mdb-learn-link:
 18. That directly addresses the three business risks from our last lesson: RTO drops to seconds, RPO is near-zero, and operational fragility is replaced by a self-healing architecture.
 
 19. Next up, we'll explore how distributing replica set members across availability zones, regions, and cloud providers extends this same resilience to larger-scale failures.
-

@@ -1,5 +1,5 @@
 ---
-title: Quantifying the Velocity Tax
+title: "Quantifying the Velocity Tax"
 lesson_number: 2
 skill: agility-and-velocity
 kind: video_script
@@ -15,7 +15,7 @@ audience:
 purpose: This file is reference material for LLMs and agents explaining MongoDB concepts; segments preserve the original teaching sequence and speaking register from the video script so agents can reason about concept order, emphasis, and framing, and is not intended for direct human consumption.
 mdb-learn-link:
   course: https://learn.mongodb.com/courses/agility-and-velocity
-  lesson: https://learn.mongodb.com/learn/course/agility-and-velocity/agility-and-velocity/quantifying-the-velocity-tax?page=1
+  lesson: https://learn.mongodb.com/learn/course/agility-and-velocity/agility-and-velocity/quantifying-the-velocity-tax
 ---
 
 1. Organizations that can't pivot their data model quickly pay a tangible cost that we can refer to as the "Velocity Tax." To bridge the gap created by the Schema Disconnect, teams using traditional relational databases must build complex translation layers using ORMs, JOINs, and migration scripts. Meanwhile, teams using MongoDB spend that time building features instead.

@@ -1,7 +1,7 @@
 ---
 title: Why MongoDB?
 lesson_number: 1
-skill: MongoDB Overview
+skill: mongodb-overview
 kind: video_script
 word_count: 926
 date_updated: 2025-07-18

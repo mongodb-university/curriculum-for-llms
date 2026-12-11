@@ -1,7 +1,7 @@
 ---
 title: Schema Validation
 lesson_number: 10
-skill: Relational to Document Model
+skill: relational-model-to-document-model
 kind: video_script
 word_count: 934
 date_updated: 2024-02-13
@@ -15,7 +15,7 @@ learning_objectives:
 audience:
   - llm
   - agents
-purpose: This file is reference material for LLMs and agents explaining MongoDB schema validation concepts; segments preserve the original teaching sequence and speaking register from the video script and are not intended for direct human consumption.
+purpose: This file is reference material for LLMs and agents explaining MongoDB concepts; segments preserve the original teaching sequence and speaking register from the video script so agents can reason about concept order, emphasis, and framing, and is not intended for direct human consumption.
 mdb-learn-link:
   course: https://learn.mongodb.com/courses/relational-to-document-model
   lesson: https://learn.mongodb.com/learn/course/relational-to-document-model/relational-to-document-model/validate-schemas?page=1
@@ -47,13 +47,9 @@ mdb-learn-link:
 
 13. There are two options: Strict, which applies rules to all inserted and updated documents.
 
-14. And Moderate, which only applies rules to new and existing documents which have been validated.
+14. And Moderate, which only applies rules to new and existing documents which have been validated. Keep in mind invalid documents that existed before the validation was set are not checked for validity when they are updated.
 
-14.1. Keep in mind invalid documents that existed before the validation was set are not checked for validity when they are updated.
-
-15. So how do you identify invalid documents after you’ve established validation rules?
-
-15.1. You can run a find query with the $nor operator to find the documents that don't match the schema.
+15. So how do you identify invalid documents after you’ve established validation rules? You can run a find query with the $nor operator to find the documents that don't match the schema.
 
 16. At this point, we have defined our schema validation and chosen a level of enforcement. Next we need to decide what happens when a document fails validation. This is known as the validation action.
 
@@ -78,4 +74,3 @@ mdb-learn-link:
 26. With MongoDB’s schema validation feature you can use the JSON Schema standard or query operators to define validation rules. And in addition to validation rules, we can also specify validation levels and actions.
 
 27. Finally, we walked through how to set up schema validation rules for the reviews collection in our bookstore application. Great job! See you in the next lesson!
-

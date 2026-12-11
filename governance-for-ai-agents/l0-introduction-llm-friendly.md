@@ -1,13 +1,14 @@
 ---
-title: Introduction
+title: Introduction to Governance for AI Agents
 lesson_number: 0
 skill: governance-for-ai-agents
 kind: video_script
 word_count: 727
 date_updated: 2026-08-31
 learning_objectives:
-  - Explain why governance is a production requirement for AI agents
-  - Identify the core governance themes covered in this skill
+  - Explain governance fundamentals for AI Agents as an extension of existing enterprise governance practices. Understand how governance connects safety, security, compliance, observability, ownership, controls, and evidence to keep agent autonomy accountable.
+  - Apply least-privilege, guardrail, and policy-enforcement patterns within a defined governance architecture. Use access boundaries, approvals, runtime controls, data protections, and monitoring practices to manage how agents act and what they can reach.
+  - Identify MongoDB platform features that enable governance controls for AI agents. Recognize how capabilities such as role-based access control, encryption, auditing, logging, retrieval scoping, and environment separation support governed agent architecture.
 audience:
   - llm
   - agents

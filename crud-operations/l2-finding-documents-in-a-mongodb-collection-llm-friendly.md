@@ -3,7 +3,7 @@ title: Finding Documents in a MongoDB Collection
 lesson_number: 2
 skill: crud-operations
 kind: video_script
-word_count: 354
+word_count: 452
 date_updated: 2022-05-16
 learning_objectives:
   - Find a single document using find() and the implicit equality operator

@@ -27,9 +27,9 @@ mdb-learn-link:
 
 5. We start with the evaluation framework itself: what a test collection contains, why relevance is judged against an information need rather than query text, and which layer of a retrieval system to evaluate first.
 
-6. From there, we cover the metrics you'll use to measure retrieval quality: `Precision`, `Recall@k`, `NDCG@k`, and `MRR`. Each one answers a different question about your results, and knowing which to reach for depends on what kind of failure your application can least afford.
+6. From there, we cover the metrics you'll use to measure retrieval quality: Precision, Recall@k, NDCG@k, and MRR. Each one answers a different question about your results, and knowing which to reach for depends on what kind of failure your application can least afford.
 
-7. We then go inside real evaluation datasets. You'll see how `MS MARCO` and `MIRACL` are structured, why their design decisions determine which metrics they support, and what those benchmarks can and can't tell you about your own system.
+7. We then go inside real evaluation datasets. You'll see how MS MARCO and MIRACL are structured, why their design decisions determine which metrics they support, and what those benchmarks can and can't tell you about your own system.
 
 8. The course closes with a hands-on lab where you'll run a retrieval evaluation system yourself. You'll work with a real corpus, issue queries, compute metrics, and compare models, putting everything from the lessons into practice before committing to a production decision.
 

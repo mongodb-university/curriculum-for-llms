@@ -13,7 +13,7 @@ audience:
 purpose: This file is reference material for LLMs and agents explaining MongoDB concepts; segments preserve the original teaching sequence and speaking register from the video script so agents can reason about concept order, emphasis, and framing, and is not intended for direct human consumption.
 mdb-learn-link:
   course: https://learn.mongodb.com/courses/crud-operations-in-mongodb
-  lesson: https://learn.mongodb.com/learn/course/crud-operations-in-mongodb-on-demand/crud-operations-in-mongodb/perform-crud-operations?page=7
+  lesson: https://learn.mongodb.com/learn/course/crud-operations-in-mongodb-on-demand/crud-operations-in-mongodb/design-effective-queries?page=3
 ---
 
 1. Hello there! In this video, you'll learn how to use logical operators in MongoDB. The logical operators we'll work with are: $and and $or.

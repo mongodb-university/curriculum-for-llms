@@ -1,9 +1,9 @@
 ---
 title: "Schema Versioning Pattern"
 lesson_number: 2
-skill: advanced-schema-design-patterns-and-antipatterns
+skill: advanced-schema-design-patterns-and-anti-patterns
 kind: video_script
-word_count: 812
+word_count: 552
 date_updated: 2023-08-11
 learning_objectives:
   - Define the schema versioning pattern

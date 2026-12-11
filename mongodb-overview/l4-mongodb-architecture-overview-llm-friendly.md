@@ -1,7 +1,7 @@
 ---
 title: MongoDB Architecture Overview
 lesson_number: 4
-skill: MongoDB Overview
+skill: mongodb-overview
 kind: video_script
 word_count: 846
 date_updated: 2025-09-19

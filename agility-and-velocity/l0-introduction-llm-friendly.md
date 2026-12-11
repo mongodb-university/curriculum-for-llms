@@ -1,14 +1,15 @@
 ---
-title: Introduction
+title: "Introduction"
 lesson_number: 0
 skill: agility-and-velocity
 kind: video_script
 word_count: 451
 date_updated: 2026-06-18
 learning_objectives:
-  - Identify the "Schema Disconnect" and why it emerges at scale
-  - Explain how schema misalignment slows development and increases cost
-  - Articulate how MongoDB's document model accelerates development and iteration
+  - Identify the "Schema Disconnect" and why it emerges at scale. Diagnose the structural misalignment between object-oriented programming models and legacy relational database tables , noting how application scaling and complex feature requirements force unified developer entities to fragment across dozens of separate rows and columns.
+  - Explain how schema misalignment slows development and increases cost. Measure the financial and temporal impacts of the "Velocity Tax," where significant engineering hours are lost to managing translation layers, modifying ORM logic, and refactoring JOINs , which accumulates technical debt , isolates "Frozen Capital" in delayed migration windows , and inflates hardware costs due to computationally expensive data reassembly.
+  - Articulate how MongoDB's document model accelerates development and iteration. Establish direct document-object alignment by keeping related data entities stored together within a native document structure , thereby eliminating data access layer complexity , bypassing traditional transformation penalties , and facilitating zero-downtime schema evolution.
+
 audience:
   - llm
   - agents
@@ -19,7 +20,7 @@ mdb-learn-link:
 
 1. Imagine building your dream home, but every time you decide to move a couch or add a new lamp, you're forced to tear down the drywall, rewrite the electrical blueprints, and wait weeks for a structural review committee to sign off. What should be a simple adjustment turns into a massive bottleneck. That sounds exhausting, but it's exactly what happens when your application tries to scale, but its legacy database architecture holds it back.
 
-2. Hi, I'm `instructor_name`, and I'm a `instructtor_role` at MongoDB. In this skill for Agility and Velocity with MongoDB, we are going to break that cycle by focusing on how your underlying data model directly impacts your ability to innovate and ship features. You will see how moving beyond rigid relational tables lets you eliminate architectural friction and start building agile systems that adapt effortlessly to changing business needs over time.
+2. Hi, I'm `instructor_name`, and I'm a `instructor_role` at MongoDB. In this skill for Agility and Velocity with MongoDB, we are going to break that cycle by focusing on how your underlying data model directly impacts your ability to innovate and ship features. You will see how moving beyond rigid relational tables lets you eliminate architectural friction and start building agile systems that adapt effortlessly to changing business needs over time.
 
 3. We'll start by examining the structural gap between code and legacy databases, a concept known as the Schema Disconnect.
 

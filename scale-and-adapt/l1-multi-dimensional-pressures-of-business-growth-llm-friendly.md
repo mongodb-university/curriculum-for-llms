@@ -22,7 +22,7 @@ mdb-learn-link:
 
 2. In this lesson, we'll explore how growth pressure strains a traditional relational database across four dimensions: data volume, product evolution, tenant management, and geographic expansion. We'll see why the instinct to simply buy bigger hardware buys time but not sustainable growth.
 
-3. Let's look at a company where this pressure is already visible. Retail Screen Dynamics, or RSD, runs a digital advertising platform that processes 100 billion requests daily. But that success is building pressure in their core, relational database instance, which is in danger of failing. The database is being asked to absorb all of that growth at once.
+3. Let's look at a company where this pressure is already visible. RetailScreen Dynamics, or RSD, runs a digital advertising platform that processes 100 billion requests daily. But that success is building pressure in their core, relational database instance, which is in danger of failing. The database is being asked to absorb all of that growth at once.
 
 4. Every new advertiser, every new campaign, every spike in traffic flows through the same bottleneck.
 

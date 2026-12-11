@@ -1,5 +1,5 @@
 ---
-title: Introduction to Lab
+title: Introduction to Retrieval Evaluation Lab
 lesson_number: 5
 skill: retrieval-evaluation
 kind: video_script
@@ -34,20 +34,3 @@ mdb-learn-link:
 8. By the end, you'll have gone from raw documents to a scored, multi-strategy evaluation table built on ground truth you created yourself.
 
 9. Once you've completed the lab, we'll also point you to the GitHub repo so you can swap in your own corpus, queries, and relevance judgments and run the same evaluation against your own data. Let's get started.
-
----
-
-## Visuals
-
-1. Talking head w/ icon
-2. Talking head
-3. Talking head w/ sidebar
-   - Corpus
-   - Queries
-   - Judgements
-4. Slides
-5. Slides
-6. Slides
-7. Slides
-8. Talking head
-9. Talking head

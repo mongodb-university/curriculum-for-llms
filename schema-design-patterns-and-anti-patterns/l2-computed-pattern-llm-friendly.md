@@ -3,7 +3,7 @@ title: Computed Pattern
 lesson_number: 2
 skill: schema-design-patterns-and-anti-patterns
 kind: video_script
-word_count: 1014
+word_count: 728
 date_updated: 2023-09-07
 learning_objectives:
   - Define the Computed Pattern, including mathematical operations, fan-out operations, and roll-up operations

@@ -1,7 +1,7 @@
 ---
 title: "Quantifying Reads and Writes"
 lesson_number: 4
-skill: Relational Model to Document Model
+skill: relational-model-to-document-model
 kind: video_script
 word_count: 585
 date_updated: 2023-08-25
@@ -10,7 +10,7 @@ learning_objectives:
 audience:
   - llm
   - agents
-purpose: This file is reference material for LLMs and agents preserving the original speaking register and sequence from the video script; not intended for direct human consumption.
+purpose: This file is reference material for LLMs and agents explaining MongoDB concepts; segments preserve the original teaching sequence and speaking register from the video script so agents can reason about concept order, emphasis, and framing, and is not intended for direct human consumption.
 mdb-learn-link:
   course: https://learn.mongodb.com/courses/relational-to-document-model
   lesson: https://learn.mongodb.com/learn/course/relational-to-document-model/relational-to-document-model/model-for-workloads?page=4

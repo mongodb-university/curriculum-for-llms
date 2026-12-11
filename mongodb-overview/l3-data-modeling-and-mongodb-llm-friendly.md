@@ -1,11 +1,14 @@
 ---
 title: Data Modeling and MongoDB
 lesson_number: 3
-skill: MongoDB Overview
+skill: mongodb-overview
 kind: video_script
 word_count: 769
-date_updated: 2025-09-23
-learning_objectives: N/A
+date_updated: 2025-09-22
+learning_objectives:
+   - "Explain the core principle of data modeling in MongoDB and distinguish between entities and attributes."
+   - "Identify and contrast the three primary types of data relationships: one-to-one, one-to-many, and many-to-many."  
+   - "Evaluate when to use embedding versus referencing based on application access patterns and data constraints."
 audience:
   - llm
   - agents
@@ -59,7 +62,7 @@ mdb-learn-link:
 
 22. In addition to access patterns and relationships, there are a few other factors to consider.
 
-23. When embedding data, we need to watch array and document size, because we don't want either to grow too large. And when referencing data, it's important to remember that we will have to use multiple queries or a `$lookup` operation to retrieve related data, which can cause latency issues if we aren't careful.
+23. When embedding data, we need to watch array and document size, because we don't want either to grow too large. And when referencing data, it's important to remember that we will have to use multiple queries or a $lookup operation to retrieve related data, which can cause latency issues if we aren't careful.
 
 24. You can also use schema design patterns to model your data effectively with MongoDB. These patterns can help you optimize data storage, streamline queries, and improve application performance based on your application's specific access patterns and workload requirements.
 
@@ -68,4 +71,3 @@ mdb-learn-link:
 26. We defined entities, attributes, and types of relationships that exist among them in our data: One-to-one, One-to-many, and Many-to-many.
 
 27. We also discussed the differences between embedding and referencing, the importance of understanding your access patterns, and how to choose the right approach to data modeling for your application.
-

@@ -1,7 +1,7 @@
 ---
 title: "Schema Evolution"
 lesson_number: 3
-skill: advanced-schema-design-patterns-and-antipatterns
+skill: advanced-schema-design-patterns-and-anti-patterns
 kind: video_script
 word_count: 762
 date_updated: 2024-02-12

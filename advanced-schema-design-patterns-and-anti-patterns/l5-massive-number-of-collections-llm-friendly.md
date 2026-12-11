@@ -1,7 +1,7 @@
 ---
 title: "Massive Number of Collections"
 lesson_number: 5
-skill: advanced-schema-design-patterns-and-antipatterns
+skill: advanced-schema-design-patterns-and-anti-patterns
 kind: video_script
 word_count: 622
 date_updated: 2023-01-23

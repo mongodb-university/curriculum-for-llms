@@ -1,7 +1,7 @@
 ---
 title: "Unnecessary Indexes"
 lesson_number: 6
-skill: advanced-schema-design-patterns-and-antipatterns
+skill: advanced-schema-design-patterns-and-anti-patterns
 kind: video_script
 word_count: 788
 date_updated: 2023-12-24

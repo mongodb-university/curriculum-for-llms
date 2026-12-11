@@ -1,5 +1,5 @@
 ---
-title: The Schema Disconnect and the Innovation Gap
+title: "The Schema Disconnect and the Innovation Gap"
 lesson_number: 1
 skill: agility-and-velocity
 kind: video_script

@@ -1,7 +1,7 @@
 ---
 title: "Schema Migrations"
 lesson_number: 4
-skill: advanced-schema-design-patterns-and-antipatterns
+skill: advanced-schema-design-patterns-and-anti-patterns
 kind: video_script
 word_count: 860
 date_updated: 2024-02-14

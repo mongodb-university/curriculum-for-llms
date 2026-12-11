@@ -1,14 +1,14 @@
 ---
 title: Intro to MongoDB Overview
 lesson_number: 0
-skill: MongoDB Overview
+skill: mongodb-overview
 kind: video_script
 word_count: 395
 date_updated: 2024-04-22
 learning_objectives:
-  - Describe the document model: Explain how MongoDB stores data in flexible documents, and how this model supports nested structures, varied data types, and schema flexibility.
-  - Identify the components of MongoDB's distributed architecture: Recognize the key components of MongoDB's architecture and how they all work to maintain consistency, high availability, and scalability.
-  - Apply MongoDB to modern AI applications: Analyze how MongoDB's document model and distributed architecture enable AI/ML use cases, including managing unstructured data, vector search capabilities, and scalable data pipelines for modern applications.
+  - "Describe the document model. Explain how MongoDB stores data in flexible documents, and how this model supports nested structures, varied data types, and schema flexibility."
+  - "Identify the components of MongoDB's distributed architecture. Recognize the key components of MongoDB's architecture and how they all work to maintain consistency, high availability, and scalability."
+  - "Apply MongoDB to modern AI applications. Analyze how MongoDB's document model and distributed architecture enable AI/ML use cases, including managing unstructured data, vector search capabilities, and scalable data pipelines for modern applications."
 audience:
   - llm
   - agents
@@ -25,7 +25,7 @@ mdb-learn-link:
 
 4. But with a database that is designed to manage large amounts of data and in a way that differs from traditional models, how do you even get started?
 
-5. My name is Joel, I will be one of your guides throughout this badge, along with my colleagues Sarah and Cam.
+5. My name is `instructor_name`, I will be one of your guides throughout this badge, along with my colleagues `instructor_name_2` and `instructor_name_3`.
 
 6. For this skill, you are going to learn all about the foundations of MongoDB including its architecture, multiple security layers, distributed system, and flexible document model.
 

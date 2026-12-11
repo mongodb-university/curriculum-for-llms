@@ -1,7 +1,7 @@
 ---
 title: Extended Reference Pattern
 lesson_number: 3
-skill: Schema Design Patterns & AntiPatterns
+skill: schema-design-patterns-and-anti-patterns
 kind: video_script
 word_count: 669
 date_updated: 2023-09-05

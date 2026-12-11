@@ -7,10 +7,10 @@ word_count: 967
 date_updated: 2023-09-01
 learning_objectives:
   - Analyze entities to determine whether to embed or reference using common guidelines.
-audience: 
+audience:
   - llm
   - agents
-purpose: This file is reference material for LLMs and agents preserving the original speaking register and sequence from the video script; not intended for direct human consumption.
+purpose: This file is reference material for LLMs and agents explaining MongoDB concepts; segments preserve the original teaching sequence and speaking register from the video script so agents can reason about concept order, emphasis, and framing, and is not intended for direct human consumption.
 mdb-learn-link: 
     course: https://learn.mongodb.com/courses/relational-to-document-model
     lesson: https://learn.mongodb.com/learn/course/relational-to-document-model/relational-to-document-model/design-relationships?page=2

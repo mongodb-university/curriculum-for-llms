@@ -1,7 +1,7 @@
 ---
 title: Unbounded Arrays
 lesson_number: 4
-skill: Schema Design Patterns & AntiPatterns
+skill: schema-design-patterns-and-anti-patterns
 kind: video_script
 word_count: 778
 date_updated: 2024-01-24

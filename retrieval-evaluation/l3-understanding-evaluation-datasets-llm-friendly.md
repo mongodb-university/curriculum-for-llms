@@ -23,7 +23,7 @@ mdb-learn-link:
 
 1. A user wants to combine vector similarity with metadata filters in a retrieval pipeline. To find that information, they type `vector search filters`. They get back five results. The results are topically related, but none answer the actual request. That gap between what a user types and what they actually need is exactly what an evaluation dataset is built to measure.
 
-2. Precision, `Recall@k`, `NDCG@k`, and `MRR` each measure a different part of retrieval quality. But all four depend on the same thing: known-correct answers to compare against. Without that reference point, there is nothing to evaluate. That reference point is an evaluation dataset.
+2. Precision, Recall@k, NDCG@k, and MRR each measure a different part of retrieval quality. But all four depend on the same thing: known-correct answers to compare against. Without that reference point, there is nothing to evaluate. That reference point is an evaluation dataset.
 
 3. In practice, you use an evaluation dataset to compare embedding models, vector, lexical, and end-to-end search systems against the same relevance judgments.
 
@@ -51,19 +51,19 @@ mdb-learn-link:
 
 15. This is the key distinction: evaluation is based on the information need, not just the typed query text. That is why evaluation datasets require explicit relevance judgments across query-document pairs.
 
-16. To summarize, every evaluation dataset has three parts: 1. A Corpus: the full set of documents. 2. Queries: the search inputs that represent user needs. 3. And Relevance judgments (`Qrels`): which are labels that say which documents are relevant for each query.
+16. To summarize, every evaluation dataset has three parts: 1. A Corpus: the full set of documents. 2. Queries: the search inputs that represent user needs. 3. And Relevance judgments (qrels): which are labels that say which documents are relevant for each query.
 
-17. To make that concrete, think back to the documentation search example. The corpus is the full set of documentation pages. The query is `vector search filters`. For that query, `Qrels` record which pages actually answer the underlying need, not just which pages contain similar words.
+17. To make that concrete, think back to the documentation search example. The corpus is the full set of documentation pages. The query is `vector search filters`. For that query, Qrels record which pages actually answer the underlying need, not just which pages contain similar words.
 
-18. `Qrels` are what turn a list of results into a score. Without them, a model might return ten plausible-looking results and still miss every document that would actually help, with no way to detect it. They are the basis for computing Precision, `Recall@k`, `NDCG@K`, and `MRR`.
+18. Qrels are what turn a list of results into a score. Without them, a model might return ten plausible-looking results and still miss every document that would actually help, with no way to detect it. They are the basis for computing Precision, Recall@k, NDCG@k, and MRR.
 
-19. Each relevance judgment in a `Qrels` file is recorded as a label - a score attached to a query and document pair that captures how relevant that document is to that query.
+19. Each relevance judgment in a Qrels file is recorded as a label - a score attached to a query and document pair that captures how relevant that document is to that query.
 
 20. Labels come in two forms, and which one you use determines which metrics the dataset can support. Binary labels are the simpler option: relevant, scored as 1, or not relevant, scored as 0. They're straightforward to collect and the right choice when relevance is unambiguous.
 
 21. Graded labels use a numeric scale, typically 0 to 2 or 0 to 3. A score of 0 means not relevant. A score of 1 means partially relevant. And a score of 2 means highly relevant. That extra resolution captures the difference between a document that gestures at the topic and one that fully resolves the need.
 
-22. The label type determines which metrics the dataset can support. Binary labels are enough for `Recall@k` and `MRR`: both only need to know whether a document is relevant or not. But `NDCG@K` rewards placing the most relevant documents highest, and to do that it needs to distinguish between degrees of relevance. Which means `NDCG@K` requires graded labels.
+22. The label type determines which metrics the dataset can support. Binary labels are enough for Recall@k and MRR: both only need to know whether a document is relevant or not. But NDCG@k rewards placing the most relevant documents highest, and to do that it needs to distinguish between degrees of relevance. Which means NDCG@k requires graded labels.
 
 23. Labels are traditionally assigned by human annotators - a person reads each query and document pair and records a judgment. This produces high-quality labels with little-to-no hallucination risk, but it doesn't scale. A dataset with 100 queries and 1,000 candidate documents means 100,000 pairs to review.
 
@@ -77,7 +77,7 @@ mdb-learn-link:
 
 28. Even so, the quality of the labels depends on which models were used, how the scoring prompt was written, and how the threshold was set. When you encounter a new benchmark, always check how relevance was assigned; it tells you how much to trust the labels.
 
-29. At a practical level, labels tell you both what you can measure and how much confidence to place in the result. Binary labels support `Recall@k` and `MRR`, because both metrics only need a yes or no relevance signal. Graded labels are needed for `NDCG@K`, because `NDCG@K` depends on ranking more relevant documents above less relevant ones.
+29. At a practical level, labels tell you both what you can measure and how much confidence to place in the result. Binary labels support Recall@k and MRR, because both metrics only need a yes or no relevance signal. Graded labels are needed for NDCG@k, because NDCG@k depends on ranking more relevant documents above less relevant ones.
 
 30. Label quality depends on who assigned the labels and how they were assigned, so always review the judging method before trusting benchmark scores.
 
@@ -85,4 +85,4 @@ mdb-learn-link:
 
 32. Relevance is judged against the information need, not the query text. That distinction is why evaluation datasets require explicit labels rather than keyword matching.
 
-33. And the label type determines what you can measure. Binary labels support `Recall@k` and `MRR`. Graded labels open the door to `NDCG@K`. The quality of those labels depends on who assigned them and how they were assigned.
+33. And the label type determines what you can measure. Binary labels support Recall@k and MRR. Graded labels open the door to NDCG@k. The quality of those labels depends on who assigned them and how they were assigned.

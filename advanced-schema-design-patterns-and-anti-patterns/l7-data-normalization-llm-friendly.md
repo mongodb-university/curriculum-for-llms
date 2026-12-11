@@ -1,7 +1,7 @@
 ---
 title: "Data Normalization"
 lesson_number: 7
-skill: advanced-schema-design-patterns-and-antipatterns
+skill: advanced-schema-design-patterns-and-anti-patterns
 kind: video_script
 word_count: 566
 date_updated: 2024-01-24

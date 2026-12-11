@@ -3,7 +3,7 @@ title: Returning Selected Fields from a Query
 lesson_number: 10
 skill: crud-operations
 kind: video_script
-word_count: 596
+word_count: 1109
 date_updated: 2022-05-17
 learning_objectives:
   - Use projection with the find() method to return only selected fields from a larger document

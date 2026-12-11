@@ -74,7 +74,7 @@ mdb-learn-link:
 
 27. The model that surfaces more correct answers, and ranks them higher, is the better model for your use case. And because the test collection is independent of any search infrastructure, you can compare many models before deploying any of them. Without this structure, the only signal you have is user complaints, often after it's already in production.
 
-28. The same three-part structure works at every layer of a retrieval system. In the next lesson, we'll look at the metrics built on top of it: `Recall@k`, `NDCG@k`, and `MRR`.
+28. The same three-part structure works at every layer of a retrieval system. In the next lesson, we'll look at the metrics built on top of it: Recall@k, NDCG@k, and MRR.
 
 29. Awesome work! Let's recap what we covered in this video. Retrieval evaluation is centered on measuring whether your embedding model, lexical or vector search, or search system serves documents that fulfill an information need.
 

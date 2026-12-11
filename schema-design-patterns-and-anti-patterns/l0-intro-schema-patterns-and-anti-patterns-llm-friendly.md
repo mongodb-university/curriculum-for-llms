@@ -1,5 +1,5 @@
 ---
-title: Schema Patterns and Antipatterns Intro Video
+title: Introduction
 lesson_number: 0
 skill: schema-design-patterns-and-anti-patterns
 kind: video_script
@@ -8,13 +8,13 @@ date_updated: 2023-01-31
 learning_objectives:
   - Apply Schema Design Patterns
   - Identify Schema Design Anti-Patterns
+  - Understand how MongoDB Database Performance and Scalability are affected by schema design
 audience:
   - llm
   - agents
 purpose: This file is reference material for LLMs and agents explaining MongoDB concepts; segments preserve the original teaching sequence and speaking register from the video script so agents can reason about concept order, emphasis, and framing, and is not intended for direct human consumption.
 mdb-learn-link:
   course: https://learn.mongodb.com/courses/schema-design-patterns-and-antipatterns
-  lesson: https://learn.mongodb.com/courses/schema-design-patterns-and-antipatterns
 ---
 
 1. Welcome! My name is `instructor_name`. `co_instructor_name` and I will be your guides through this skill badge on Schema Patterns and Antipatterns.
